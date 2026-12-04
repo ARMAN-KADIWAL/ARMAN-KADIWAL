@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="164" viewBox="0 0 440 164" role="img" aria-label="Recovery">
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a7e0c6" opacity=".25"/></pattern></defs>
+<defs><linearGradient id="obsidian-wash" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#102725"/><stop offset=".55" stop-color="#102725"/><stop offset="1" stop-color="#0d151a"/></linearGradient><linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#987145"/><stop offset=".43" stop-color="#f5d39b"/><stop offset=".72" stop-color="#e8b873"/><stop offset="1" stop-color="#8e683f"/></linearGradient></defs><rect x="1" y="1" width="438" height="162" rx="13" fill="url(#obsidian-wash)" stroke="#a7e0c6" stroke-opacity=".56" stroke-width="2"/>
+<path d="M19 36h402m-402 91h402" stroke="#a7e0c6" stroke-opacity=".5"/>
+<text x="20" y="25" font-family="monospace" font-size="14" fill="#a7e0c6" font-weight="700" letter-spacing="1.5">EVIDENCE / 01</text>
+<text x="420" y="25" font-family="monospace" font-size="14" text-anchor="end" fill="#a7e0c6">OPEN ↗</text>
+<text x="20" y="80" font-family="system-ui,sans-serif" font-size="38" font-weight="800" letter-spacing="-.8" fill="#f4ecdd">Recovery</text>
+<text x="21" y="105" font-family="monospace" font-size="15" fill="#a7e0c6">SIMULATE / VERIFY</text>
+<g transform="translate(267 28)"><rect x="2" y="20" width="151" height="69" rx="5" fill="url(#dots)" stroke="#a7e0c6" stroke-opacity=".34"/><path d="M10 58h24l10 21h27l10-49h23l11 28h27" stroke="#a7e0c6" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="20" y="150" font-family="monospace" font-size="16" font-weight="600" fill="#a7e0c6">GhostDock + SQLite restore</text>
+</svg>

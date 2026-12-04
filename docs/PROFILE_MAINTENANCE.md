@@ -2,6 +2,8 @@
 
 ## Build Atlas
 
+The Obsidian edition (`assets/build-atlas/obsidian/`) uses deep blue-black surfaces, burnished gold for the identity, and muted sea-glass and copper accents to distinguish different types of work. The approved gallery layout, evidence links, and animation timing remain unchanged.
+
 Below the gallery, the four evidence cards link straight to a demo, lab index, CI run, or study tracker. The GhostDock storyboard illustrates three selected journal moments; the original ten-event replay and transcript remain in the expandable section. The contribution cover opens the native GitHub calendar; the existing contribution snake is unchanged.
 
 The current gallery has one clickable SVG cover per public repository in [`assets/build-atlas/`](../assets/build-atlas/). Each cover pairs a short project description with an illustration of a real idea or documented experiment. GhostDock, Python and Android use brief, distinct CSS animations. Reduced-motion preferences disable them.
