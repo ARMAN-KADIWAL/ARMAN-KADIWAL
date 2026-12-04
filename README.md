@@ -1,11 +1,27 @@
 # Arman Kadiwal
 
-I build small tools to tell whether a restart actually worked and whether a backup restored the right data. Here are two cases where the obvious check wasn't enough.
+I write Python and Bash. Two things I test: whether a service actually came back, and whether a restore brought back the right data.
 
-<img width="100%" src="./assets/casebook/working-notes.svg" alt="Casebook: GhostDock verified its simulated replacement at 22 seconds; a 40-row backup with one modified amount failed its content hash check." />
+[Projects](#repository-gallery) · [Full incident replay](#ghostdock-incident-replay)
 
-**GhostDock** · [Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Open the saved journal](https://github.com/ARMAN-KADIWAL/GhostDock/blob/62c1c6c57bd19d5c29d6a08061875d0d2092b5a2/docs/examples/simulated-recovery/events.jsonl)  
-**Backup Automation** · [Open the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
+### GhostDock · from the simulation journal
+
+```text
+01–03s  SUSPECT          3 failed probes
+03s     REPAIRING_LOCAL  1 restart attempt
+17s     VERIFYING_CLOUD
+22s     RECOVERED_CLOUD
+```
+
+The restart wasn't enough. The simulated replacement passed the application check. [Read the journal](https://github.com/ARMAN-KADIWAL/GhostDock/blob/62c1c6c57bd19d5c29d6a08061875d0d2092b5a2/docs/examples/simulated-recovery/events.jsonl) · [Run the demo](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute)
+
+### Backup Automation · one line from the SQLite test
+
+```sql
+UPDATE orders SET amount = amount + 0.5 WHERE order_id = 1
+```
+
+**40 rows before. 40 after.** The test flags a content-hash mismatch. [Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
 
 ## Repository gallery
 
