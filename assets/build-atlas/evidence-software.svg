@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="164" viewBox="0 0 440 164" role="img" aria-label="Software">
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffe084" opacity=".25"/></pattern></defs>
+<rect x="1" y="1" width="438" height="162" rx="13" fill="#272e66" stroke="#ffe084" stroke-opacity=".56" stroke-width="2"/>
+<path d="M19 36h402m-402 91h402" stroke="#ffe084" stroke-opacity=".5"/>
+<text x="20" y="25" font-family="monospace" font-size="14" fill="#ffe084" font-weight="700" letter-spacing="1.5">EVIDENCE / 03</text>
+<text x="420" y="25" font-family="monospace" font-size="14" text-anchor="end" fill="#ffe084">OPEN ↗</text>
+<text x="20" y="80" font-family="system-ui,sans-serif" font-size="38" font-weight="800" letter-spacing="-.8" fill="#fdf3dc">Software</text>
+<text x="21" y="105" font-family="monospace" font-size="15" fill="#ffe084">TEST / RELEASE</text>
+<g transform="translate(267 28)"><rect x="2" y="20" width="151" height="69" rx="5" fill="url(#dots)" stroke="#ffe084" stroke-opacity=".34"/><path d="M14 80h19V62h24v18h22V42h24v38h23V34h13" stroke="#ffe084" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="20" y="150" font-family="monospace" font-size="16" font-weight="600" fill="#ffe084">Python + Android + C</text>
+</svg>

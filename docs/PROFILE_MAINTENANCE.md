@@ -2,6 +2,8 @@
 
 ## Build Atlas
 
+Below the gallery, the four evidence cards link straight to a demo, lab index, CI run, or study tracker. The GhostDock storyboard illustrates three selected journal moments; the original ten-event replay and transcript remain in the expandable section. The contribution cover opens the native GitHub calendar; the existing contribution snake is unchanged.
+
 The current gallery has one clickable SVG cover per public repository in [`assets/build-atlas/`](../assets/build-atlas/). Each cover pairs a short project description with an illustration of a real idea or documented experiment. GhostDock, Python and Android use brief, distinct CSS animations. Reduced-motion preferences disable them.
 
 The gallery is two columns with a linked cover and meaningful alt text for each repository. When adding a public repo, add a cover and a direct entry under **Demos and proof**. Leave private repos out. Keep metrics aligned with the current repo's public evidence.
