@@ -1,19 +1,56 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/field-notes/compact-dark.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/field-notes/compact-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/field-notes/wide-dark.svg" />
-  <img src="./assets/field-notes/wide-light.svg" width="100%" alt="Arman Kadiwal. Systems Field Notes: Python, systems, and security. An animated schematic of the GhostDock simulated incident shows failed probes, a local restart, and a verified replacement." />
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/afterlight/hero-compact.svg" />
+  <img src="./assets/afterlight/hero.svg" width="100%" alt="Arman Kadiwal, Afterlight Portfolio. A violet and mint orbit animates around the AK monogram. Systems, security, and software." />
 </picture>
 
-I build tools that answer two questions: **Did the service actually recover? Did the backup restore the right data?** I keep the demos, logs, and tests in the repo so you can check the answer yourself.
+I build tools that verify whether a service recovered and whether a backup restored the right data. I document what was tested, what was simulated, and what’s still open.
 
-[Featured work](#featured-work) · [Learning tracks](#learning-tracks) · [Android experiments](#android-experiments) · [Contribution trail](#contribution-trail)
+[**Systems & recovery**](#systems--recovery) · [**Software & interfaces**](#software--interfaces) · [**Security & portfolio**](#security--portfolio) · [**GhostDock replay**](#ghostdock-incident-replay)
 
-## Featured work
+## Public repository index
 
-### 01 · GhostDock: verify the service, not the restart
+### Systems & recovery
 
-A clean exit code tells me a restart command ran. GhostDock checks the app’s HTTP response for the expected identity instead. In this **simulation**, three probes fail, a local restart is attempted, and a simulated EC2 replacement is verified at **22 seconds on the demo clock**.
+<img src="./assets/afterlight/systems.svg" width="100%" alt="" />
+
+**01. [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock)** · *Python / AWS*  
+Checks application identity after a restart instead of assuming a successful command means recovery. [Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Read the architecture](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/architecture.md)
+
+**02. [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation)** · *Python / SQLite*  
+The restore test changes one order while keeping the row count the same. A content hash catches the mismatch. [Run the restore demo](https://github.com/ARMAN-KADIWAL/backup-automation#single-command-demo) · [Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
+
+**03. [Linux Deep Dive](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive)** · *Linux / system administration*  
+89 numbered labs rebuilt, including one manual lab. Foundation exercises are tracked separately. [Browse the lab index](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive#lab-index)
+
+**04. [Bash Script Deep Dive](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-)** · *Bash / automation*  
+Nine supplied labs cover shell fundamentals, backups, log rotation, and file maintenance. [Browse the lab index](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-#lab-index)
+
+### Software & interfaces
+
+<img src="./assets/afterlight/software.svg" width="100%" alt="" />
+
+**05. [Python Deep Dive](https://github.com/ARMAN-KADIWAL/python-deep-dive)** · *Python / testing*  
+94 lab folders covering fundamentals, automation, Flask, networking, and more. The capstone CI recorded **11 passing tests** and **97.58% line coverage**. [Open the capstone](https://github.com/ARMAN-KADIWAL/python-deep-dive/tree/main/Lab%20100) · [See the recorded CI run](https://github.com/ARMAN-KADIWAL/python-deep-dive/actions/runs/46041721824)
+
+**06. [Android Experiments](https://github.com/ARMAN-KADIWAL/extra_work_123hy)** · *Kotlin / Android*  
+Bounce Lab explores touch and motion; ChatWave explores local conversations, search, and reactions. [Bounce Lab release](https://github.com/ARMAN-KADIWAL/extra_work_123hy/releases/tag/bounce-lab-v1.0.0) · [ChatWave](https://github.com/ARMAN-KADIWAL/extra_work_123hy#android-project-chatwave)
+
+**07. [Turbo C Data Structures](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs)** · *C / algorithms*  
+20 college programs covering searches, sorts, and data structures. [View the program list](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs#programs)
+
+### Security & portfolio
+
+<img src="./assets/afterlight/security.svg" width="100%" alt="" />
+
+**08. [CISSP Study Portfolio](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-)** · *Information security / independent study*  
+An eight-domain study roadmap, with exercises and a progress tracker. This is preparation, not a certification claim. [Open the tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md)
+
+**09. [Afterlight Profile Source](https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL)** · *SVG / motion design*  
+This portfolio’s source: self-hosted animations, responsive artwork, accessible motion settings, and a contribution workflow. [Browse the art](./assets/afterlight/) · [Read the maintenance notes](./docs/PROFILE_MAINTENANCE.md)
+
+## GhostDock incident replay
+
+Three failed probes. One local restart attempt. A simulated EC2 replacement is verified at **22 seconds on the demo clock**. The replay follows the saved journal, not a live production run.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/workbench/replay-mobile-still.png" />
@@ -43,30 +80,6 @@ A clean exit code tells me a restart command ran. GhostDock checks the app’s H
 The demo records a successful application check through simulated AWS Systems Manager. Live EC2/SSM acceptance testing is still pending. [Validation notes](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/validation.md)
 
 </details>
-
-### 02 · Backup Recovery Tester: catch the change a row count misses
-
-One order changes by **0.50** in a 40-row SQLite fixture. The row count still matches; the saved content hash catches the mismatch.
-
-[Run the restore demo](https://github.com/ARMAN-KADIWAL/backup-automation#single-command-demo) · [Read the tamper test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
-
-### 03 · Python Deep Dive: 94 labs and a tested capstone
-
-The portfolio goes from Python fundamentals to Flask, networking, and typing. The Task Manager capstone recorded **11 passing tests** and **97.58% line coverage** in its linked CI run.
-
-[Browse the labs](https://github.com/ARMAN-KADIWAL/python-deep-dive) · [Open the capstone](https://github.com/ARMAN-KADIWAL/python-deep-dive/tree/main/Lab%20100) · [Read verification notes](https://github.com/ARMAN-KADIWAL/python-deep-dive/blob/main/docs/VERIFICATION.md) · [See the CI run](https://github.com/ARMAN-KADIWAL/python-deep-dive/actions/runs/46041721824)
-
-## Learning tracks
-
-- **Information security:** [CISSP study portfolio](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-) and [progress tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md). Independent study across eight domains, not a certification claim.
-- **Linux and Bash:** [Linux Deep Dive](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive) and [Bash Script Deep Dive](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-) for operating-system fundamentals and shell automation.
-- **Data structures:** [C exercises](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs), from stacks and queues to trees and graphs.
-
-## Android experiments
-
-**Bounce Lab** turns a tap or drag into a bubble that falls, squashes on landing, and rebounds. **ChatWave** explores local conversations, search, and reactions.
-
-[Try the Bounce Lab release](https://github.com/ARMAN-KADIWAL/extra_work_123hy/releases/tag/bounce-lab-v1.0.0) · [Read the canvas code](https://github.com/ARMAN-KADIWAL/extra_work_123hy/blob/main/android-bounce-lab/app/src/main/java/com/example/bouncelab/MainActivity.kt) · [Explore ChatWave](https://github.com/ARMAN-KADIWAL/extra_work_123hy#android-project-chatwave)
 
 ## Contribution trail
 

@@ -1,5 +1,11 @@
 # Profile artwork
 
+## Afterlight
+
+The current portfolio uses self-contained SVGs in [`assets/afterlight/`](../assets/afterlight/). The desktop and compact covers share the same violet-and-mint palette. The orbit, segmented rings and accent glow move independently. The three repository groups have their own motion strips. A reduced-motion media query disables decorative movement in all five SVGs. No scripts, remote fonts, or hosted badge services are required.
+
+Keep the README's numbered index aligned with public repositories. Leave private repositories out. Each entry should link to the source and, when available, a demo, release, or verification record.
+
 ## Systems Field Notes
 
 The current cover uses an original SVG schematic inspired by the pinned GhostDock journal. The curve is illustrative, not measured telemetry. A scan line and endpoint pulse run twice, then stop. The SVG disables both effects for readers who prefer reduced motion. No scripts, remote fonts, or badge services are required.
