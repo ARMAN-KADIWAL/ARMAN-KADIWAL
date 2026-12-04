@@ -4,22 +4,13 @@ I write Python and Bash. Two things I test: whether a service actually came back
 
 [Projects](#repository-gallery) · [Full incident replay](#ghostdock-incident-replay)
 
-### GhostDock · from the simulation journal
+<img width="100%" src="./assets/casebook/two-traces.svg" alt="Two animated traces from Arman's repos. Simulated GhostDock recovery: failed probes, one restart, verification, and a successful replacement at 22 seconds. SQLite test: after an update the row count still matches, but the content hash does not." />
 
-```text
-01–03s  SUSPECT          3 failed probes
-03s     REPAIRING_LOCAL  1 restart attempt
-17s     VERIFYING_CLOUD
-22s     RECOVERED_CLOUD
-```
+### GhostDock · what the log says
 
 The restart wasn't enough. The simulated replacement passed the application check. [Read the journal](https://github.com/ARMAN-KADIWAL/GhostDock/blob/62c1c6c57bd19d5c29d6a08061875d0d2092b5a2/docs/examples/simulated-recovery/events.jsonl) · [Run the demo](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute)
 
-### Backup Automation · one line from the SQLite test
-
-```sql
-UPDATE orders SET amount = amount + 0.5 WHERE order_id = 1
-```
+### Backup Automation · what the row count missed
 
 **40 rows before. 40 after.** The test flags a content-hash mismatch. [Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
 
