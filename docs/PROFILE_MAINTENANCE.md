@@ -1,6 +1,14 @@
 # Profile artwork
 
-The cover is an animated pen plotter drawing my initials. The initials and their curved underline use one path for the ink, brass nib and carriage. A flexible cable follows the gantry. The nib indicator follows pen contact, and a diagonal copper highlight crosses the name. The README provides day and night covers, a narrower composition for phones and still posters for readers who prefer reduced motion.
+## Systems Field Notes
+
+The current cover uses an original SVG schematic inspired by the pinned GhostDock journal. The curve is illustrative, not measured telemetry. A scan line and endpoint pulse run twice, then stop. The SVG disables both effects for readers who prefer reduced motion. No scripts, remote fonts, or badge services are required.
+
+The README chooses a wide or compact image and a light or dark palette. The four self-contained source files live in [`assets/field-notes/`](../assets/field-notes/). Keep the narrative, alt text, and palettes aligned when editing either layout.
+
+## Archived Workbench cover
+
+The previous cover is an animated pen plotter drawing my initials. The initials and their curved underline use one path for the ink, brass nib and carriage. A flexible cable follows the gantry. The nib indicator follows pen contact, and a diagonal copper highlight crosses the name. The README provides day and night covers, a narrower composition for phones and still posters for readers who prefer reduced motion.
 
 ## GhostDock replay
 

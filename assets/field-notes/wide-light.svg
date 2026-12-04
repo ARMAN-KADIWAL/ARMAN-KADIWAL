@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" width="1120" height="380" role="img" aria-labelledby="title desc">
+<title id="title">Arman Kadiwal | Systems Field Notes</title><desc id="desc">Python, systems, and security. An illustrated GhostDock simulation traces failed probes, a local restart, and a verified replacement. This is a schematic, not measured telemetry.</desc>
+<style>
+.sans{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}.mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+.scan{opacity:0;animation:sweep 4.8s ease-in-out 2}.settle{transform-origin:1058px 150px;opacity:0;animation:pulse 4.8s ease-out 2}
+@keyframes sweep{0%{transform:translateX(0);opacity:0}12%{opacity:.7}72%{opacity:.7}82%,100%{transform:translateX(438px);opacity:0}}
+@keyframes pulse{0%,65%{opacity:0;transform:scale(.5)}76%{opacity:.8}93%,100%{opacity:0;transform:scale(2.3)}}
+@media(prefers-reduced-motion:reduce){.scan,.settle{animation:none}}
+</style>
+<defs><linearGradient id="signal" x2="100%" y2="0%"><stop stop-color="#aa3d26"/><stop offset=".55" stop-color="#805016"/><stop offset="1" stop-color="#155b48"/></linearGradient>
+<pattern id="raster" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#a2b8b0" opacity=".17"/></pattern></defs>
+<rect x="1" y="1" width="1118" height="378" rx="17" fill="#f5f2e9" stroke="#b9c5ba" stroke-width="2"/>
+<rect x="851" y="2" width="226" height="49" fill="url(#raster)"/>
+<path d="M43 52H1077" fill="none" stroke="#c4d3c9" />
+<rect x="43" y="22" width="21" height="17" rx="3" fill="none" stroke="#805016"/>
+<path d="M48 34l5-8 5 8m-8-3h6" fill="none" stroke="#805016" stroke-width="1.3"/>
+<text x="75" y="35" class="mono" font-size="14" fill="#435c58" letter-spacing="2" font-weight="700">SYSTEMS FIELD NOTES</text>
+<text x="1077" y="35" class="mono" font-size="14" fill="#435c58" text-anchor="end" letter-spacing="1">AK / 01</text>
+<text x="43" y="168" class="sans" font-size="67" fill="#182827" font-weight="750" letter-spacing="-2">Arman Kadiwal</text>
+<text x="43" y="213" class="sans" font-size="24" fill="#435c58" font-weight="500">Python · Systems · Security</text>
+<text x="43" y="253" class="mono" font-size="16" fill="#805016" >Build it. Break it. Verify the fix.</text>
+<rect x="596" y="75" width="486" height="224" rx="11" fill="#eaf0e6" stroke="#b9c5ba"/>
+<text x="617" y="103" class="mono" font-size="15" fill="#182827" font-weight="700">GHOSTDOCK / INCIDENT TRACE</text>
+<text x="1063" y="103" class="mono" font-size="12" fill="#805016" text-anchor="end" letter-spacing="1">SIMULATION</text>
+<path d="M620 117H1058" fill="none" stroke="#c4d3c9" />
+<path d="M620 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M693 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M766 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M839 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M912 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M985 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M1058 131v103" stroke="#c4d3c9" stroke-dasharray="3 5"/><path d="M620 131H1058" fill="none" stroke="#c4d3c9" /><path d="M620 165H1058" fill="none" stroke="#c4d3c9" /><path d="M620 200H1058" fill="none" stroke="#c4d3c9" /><path d="M620 234H1058" fill="none" stroke="#c4d3c9" />
+<path d="M620 168 L681 168 L699 201 L725 201 L743 216 L769 216 L795 230 L830 230 L857 192 L905 192 L935 174 L984 174 L1010 150 L1058 150" fill="none" stroke="#d7e1d7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 168 L681 168 L699 201 L725 201 L743 216 L769 216 L795 230 L830 230 L857 192 L905 192 L935 174 L984 174 L1010 150 L1058 150" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="scan" d="M620 128v109" stroke="#155b48" stroke-width="1.6"/>
+<circle class="settle" cx="1058" cy="150" r="8" stroke="#155b48" stroke-width="2" fill="none"/>
+<circle cx="1058" cy="150" r="4" fill="#155b48"/>
+<path d="M620 257H1058" fill="none" stroke="#c4d3c9" />
+<text x="620" y="282" class="mono" font-size="13" fill="#aa3d26" >01 / PROBES FAIL</text>
+<text x="839" y="282" class="mono" font-size="13" fill="#805016" text-anchor="middle">02 / RESTART</text>
+<text x="1058" y="282" class="mono" font-size="13" fill="#155b48" text-anchor="end">03 / VERIFIED</text>
+<path d="M43 330H1077" fill="none" stroke="#c4d3c9" />
+<text x="43" y="356" class="mono" font-size="14" fill="#435c58" letter-spacing=".6">INDEPENDENT PROJECTS / REPRODUCIBLE DEMOS</text>
+<text x="1077" y="356" class="mono" font-size="14" fill="#435c58" text-anchor="end" letter-spacing=".6">PORTFOLIO / ARMAN-KADIWAL</text>
+</svg>
