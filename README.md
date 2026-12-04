@@ -1,52 +1,45 @@
-<picture>
-  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/afterlight/hero-compact.svg" />
-  <img src="./assets/afterlight/hero.svg" width="100%" alt="Arman Kadiwal, Afterlight Portfolio. A violet and mint orbit animates around the AK monogram. Systems, security, and software." />
-</picture>
+<img width="100%" src="./assets/build-atlas/cover.svg" alt="Arman Kadiwal · Build Atlas" />
 
-I build tools that verify whether a service recovered and whether a backup restored the right data. I document what was tested, what was simulated, and what’s still open.
+**Systems, security, and software.** I build small tools, test how they fail, and publish the evidence.
 
-[**Systems & recovery**](#systems--recovery) · [**Software & interfaces**](#software--interfaces) · [**Security & portfolio**](#security--portfolio) · [**GhostDock replay**](#ghostdock-incident-replay)
+## Repository gallery
 
-## Public repository index
+Open a cover to see the repository. [Jump to demos and proof](#demos-and-proof).
 
-### Systems & recovery
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/GhostDock"><img width="48%" src="./assets/build-atlas/ghostdock.svg" alt="GhostDock: Recovery, verified. 10-event simulation." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/backup-automation"><img width="48%" src="./assets/build-atlas/backup.svg" alt="Restore integrity: Same rows. Wrong data. 40-row SQLite fixture." /></a>
+</p>
 
-<img src="./assets/afterlight/systems.svg" width="100%" alt="" />
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/python-deep-dive"><img width="48%" src="./assets/build-atlas/python.svg" alt="Python Deep Dive: From basics to capstone. 94 lab folders." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive"><img width="48%" src="./assets/build-atlas/linux.svg" alt="Linux Deep Dive: Practical sysadmin labs. 89 numbered labs." /></a>
+</p>
 
-**01. [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock)** · *Python / AWS*  
-Checks application identity after a restart instead of assuming a successful command means recovery. [Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Read the architecture](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/architecture.md)
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-"><img width="48%" src="./assets/build-atlas/bash.svg" alt="Bash Scripting: Backups, logs, files. Automation labs." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-"><img width="48%" src="./assets/build-atlas/cissp.svg" alt="CISSP Study: Independent study. 8 security domains." /></a>
+</p>
 
-**02. [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation)** · *Python / SQLite*  
-The restore test changes one order while keeping the row count the same. A content hash catches the mismatch. [Run the restore demo](https://github.com/ARMAN-KADIWAL/backup-automation#single-command-demo) · [Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/extra_work_123hy"><img width="48%" src="./assets/build-atlas/android.svg" alt="Android Labs: Touch, motion, chat. Bounce Lab + ChatWave." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs"><img width="48%" src="./assets/build-atlas/c.svg" alt="C &amp; Data Structures: Search, sort, traverse. 20 C programs." /></a>
+</p>
 
-**03. [Linux Deep Dive](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive)** · *Linux / system administration*  
-89 numbered labs rebuilt, including one manual lab. Foundation exercises are tracked separately. [Browse the lab index](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive#lab-index)
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL"><img width="48%" src="./assets/build-atlas/source.svg" alt="Profile Source: See how this was built. Original SVG art." /></a>
+</p>
 
-**04. [Bash Script Deep Dive](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-)** · *Bash / automation*  
-Nine supplied labs cover shell fundamentals, backups, log rotation, and file maintenance. [Browse the lab index](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-#lab-index)
+## Demos and proof
 
-### Software & interfaces
+| Area | Start here |
+| --- | --- |
+| **Recovery** | [GhostDock simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [SQLite restore test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40) |
+| **Automation** | [Linux labs](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive#lab-index) · [Bash labs](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-#lab-index) |
+| **Software** | [Python capstone CI](https://github.com/ARMAN-KADIWAL/python-deep-dive/actions/runs/46041721824) · [Android release](https://github.com/ARMAN-KADIWAL/extra_work_123hy/releases/tag/bounce-lab-v1.0.0) · [C programs](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs#programs) |
+| **Security and design** | [CISSP study tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md) · [Profile artwork](./assets/build-atlas/) |
 
-<img src="./assets/afterlight/software.svg" width="100%" alt="" />
-
-**05. [Python Deep Dive](https://github.com/ARMAN-KADIWAL/python-deep-dive)** · *Python / testing*  
-94 lab folders covering fundamentals, automation, Flask, networking, and more. The capstone CI recorded **11 passing tests** and **97.58% line coverage**. [Open the capstone](https://github.com/ARMAN-KADIWAL/python-deep-dive/tree/main/Lab%20100) · [See the recorded CI run](https://github.com/ARMAN-KADIWAL/python-deep-dive/actions/runs/46041721824)
-
-**06. [Android Experiments](https://github.com/ARMAN-KADIWAL/extra_work_123hy)** · *Kotlin / Android*  
-Bounce Lab explores touch and motion; ChatWave explores local conversations, search, and reactions. [Bounce Lab release](https://github.com/ARMAN-KADIWAL/extra_work_123hy/releases/tag/bounce-lab-v1.0.0) · [ChatWave](https://github.com/ARMAN-KADIWAL/extra_work_123hy#android-project-chatwave)
-
-**07. [Turbo C Data Structures](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs)** · *C / algorithms*  
-20 college programs covering searches, sorts, and data structures. [View the program list](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs#programs)
-
-### Security & portfolio
-
-<img src="./assets/afterlight/security.svg" width="100%" alt="" />
-
-**08. [CISSP Study Portfolio](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-)** · *Information security / independent study*  
-An eight-domain study roadmap, with exercises and a progress tracker. This is preparation, not a certification claim. [Open the tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md)
-
-**09. [Afterlight Profile Source](https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL)** · *SVG / motion design*  
-This portfolio’s source: self-hosted animations, responsive artwork, accessible motion settings, and a contribution workflow. [Browse the art](./assets/afterlight/) · [Read the maintenance notes](./docs/PROFILE_MAINTENANCE.md)
+The CISSP repository documents independent study, not a certification. The GhostDock recovery below is a simulation, not a live AWS result.
 
 ## GhostDock incident replay
 

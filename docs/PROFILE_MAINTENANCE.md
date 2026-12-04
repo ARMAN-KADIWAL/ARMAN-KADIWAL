@@ -1,8 +1,15 @@
 # Profile artwork
 
+## Build Atlas
+
+The current gallery has one clickable SVG cover per public repository in [`assets/build-atlas/`](../assets/build-atlas/). Each cover pairs a short project description with an illustration of a real idea or documented experiment. GhostDock, Python and Android use brief, distinct CSS animations. Reduced-motion preferences disable them.
+
+The gallery is two columns with a linked cover and meaningful alt text for each repository. When adding a public repo, add a cover and a direct entry under **Demos and proof**. Leave private repos out. Keep metrics aligned with the current repo's public evidence.
+
+
 ## Afterlight
 
-The current portfolio uses self-contained SVGs in [`assets/afterlight/`](../assets/afterlight/). The desktop and compact covers share the same violet-and-mint palette. The orbit, segmented rings and accent glow move independently. The three repository groups have their own motion strips. A reduced-motion media query disables decorative movement in all five SVGs. No scripts, remote fonts, or hosted badge services are required.
+The previous Afterlight portfolio uses self-contained SVGs in [`assets/afterlight/`](../assets/afterlight/). The desktop and compact covers share the same violet-and-mint palette. The orbit, segmented rings and accent glow move independently. The three repository groups have their own motion strips. A reduced-motion media query disables decorative movement in all five SVGs. No scripts, remote fonts, or hosted badge services are required.
 
 Keep the README's numbered index aligned with public repositories. Leave private repositories out. Each entry should link to the source and, when available, a demo, release, or verification record.
 

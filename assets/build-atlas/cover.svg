@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="155" viewBox="0 0 880 155" role="img" aria-labelledby="t">
+<title id="t">Arman Kadiwal, Build Atlas</title>
+<defs><pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 6l7-7m-1 7 7-7" fill="none" stroke="#355246" stroke-opacity=".22"/></pattern></defs>
+<rect x="1" y="1" width="878" height="153" rx="14" fill="#f5ebd8" stroke="#9a806a" stroke-width="2"/>
+<path d="M23 40h834m-834 89h834" stroke="#9a806a" stroke-opacity=".65"/>
+<text x="24" y="26" font-size="16" font-family="monospace" font-weight="700" letter-spacing="1.8" fill="#a33c27">BUILD ATLAS / ARMAN’S PUBLIC WORK</text>
+<text x="21" y="104" font-size="62" font-family="system-ui,sans-serif" font-weight="850" letter-spacing="-2" fill="#202c27">Arman Kadiwal</text>
+<path d="M631 54H856v60H631z" fill="url(#lines)"/>
+<circle cx="787" cy="83" r="24" fill="#aa402b"/><circle cx="796" cy="83" r="24" fill="#f5ebd8"/><circle cx="815" cy="83" r="24" fill="none" stroke="#355246" stroke-width="2"/>
+<text x="855" y="143" font-size="11" text-anchor="end" font-family="monospace" letter-spacing="1" fill="#355246">SYSTEMS / SECURITY / SOFTWARE</text>
+</svg>
