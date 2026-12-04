@@ -1,6 +1,6 @@
 # Profile artwork
 
-The live README is now a notebook: the repository index and project notes are native Markdown. The detailed simulation and contribution animations are still available inside expandable sections. The previous visual editions below are preserved as source assets rather than used as the default layout.
+The live README pairs a short notebook-style introduction and native project notes with the original colored Build Atlas gallery. The text index, detailed simulation replay and contribution animation are available in expandable sections. The Obsidian and Spectral editions remain preserved as source assets.
 
 ## Build Atlas
 
