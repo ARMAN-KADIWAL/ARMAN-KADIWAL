@@ -1,8 +1,11 @@
 # Arman Kadiwal
 
-I write Python and Bash for small systems projects. A lot of my work comes down to two questions: did the app actually come back, and did the backup restore the right data?
+I build small tools to tell whether a restart actually worked and whether a backup restored the right data. Here are two cases where the obvious check wasn't enough.
 
-[Projects](#repository-gallery) · [Demos and proof](#demos-and-proof) · [Incident replay](#ghostdock-incident-replay)
+<img width="100%" src="./assets/casebook/working-notes.svg" alt="Casebook: GhostDock verified its simulated replacement at 22 seconds; a 40-row backup with one modified amount failed its content hash check." />
+
+**GhostDock** · [Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Open the saved journal](https://github.com/ARMAN-KADIWAL/GhostDock/blob/62c1c6c57bd19d5c29d6a08061875d0d2092b5a2/docs/examples/simulated-recovery/events.jsonl)  
+**Backup Automation** · [Open the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
 
 ## Repository gallery
 
@@ -54,17 +57,11 @@ Each card opens its repo.
 
 ## Demos and proof
 
-### [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock): a restart isn't a health check
+The recovery trace above is a simulation, not a production benchmark. The backup result comes from a SQLite test fixture: the row count matches, but the contents don't.
 
-A restart can exit cleanly without bringing the right app back. GhostDock checks the app's HTTP response for the expected identity. In the saved simulation, the replacement passed that check at 22 seconds. Live EC2/SSM testing is still pending.
-
-[Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Read the architecture](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/architecture.md)
-
-### [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation): 40 rows can still be wrong
-
-In one SQLite restore test, a single order amount changes by 0.50. The restored table still has 40 rows. A content hash catches what the row count misses.
-
-[Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
+- [Python capstone CI run](https://github.com/ARMAN-KADIWAL/python-deep-dive/actions/runs/46041721824)
+- [Linux lab index](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive#lab-index) · [Bash lab index](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-#lab-index)
+- [Android release](https://github.com/ARMAN-KADIWAL/extra_work_123hy/releases/tag/bounce-lab-v1.0.0) · [C exercises](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs#programs) · [CISSP study tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md)
 
 ## GhostDock incident replay
 
