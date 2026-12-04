@@ -2,23 +2,38 @@
 
 I write Python and Bash for small systems projects. A lot of my work comes down to two questions: did the app actually come back, and did the backup restore the right data?
 
-[Repository index](#repository-gallery) · [Incident replay](#ghostdock-incident-replay)
-
-## Demos and proof
-
-### [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock): a restart isn't a health check
-
-A restart can exit cleanly without bringing the right app back. GhostDock checks the app's HTTP response for the expected identity. In the saved simulation, the replacement passed that check at 22 seconds. Live EC2/SSM testing is still pending.
-
-[Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Read the architecture](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/architecture.md)
-
-### [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation): 40 rows can still be wrong
-
-In one SQLite restore test, a single order amount changes by 0.50. The restored table still has 40 rows. A content hash catches what the row count misses.
-
-[Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
+[Projects](#repository-gallery) · [Demos and proof](#demos-and-proof) · [Incident replay](#ghostdock-incident-replay)
 
 ## Repository gallery
+
+Each card opens its repo.
+
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/GhostDock"><img width="48%" src="./assets/build-atlas/ghostdock.svg" alt="GhostDock: Recovery, verified. 10-event simulation." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/backup-automation"><img width="48%" src="./assets/build-atlas/backup.svg" alt="Restore integrity: Same rows. Wrong data. 40-row SQLite fixture." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/python-deep-dive"><img width="48%" src="./assets/build-atlas/python.svg" alt="Python Deep Dive: From basics to capstone. 94 lab folders." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive"><img width="48%" src="./assets/build-atlas/linux.svg" alt="Linux Deep Dive: Practical sysadmin labs. 89 numbered labs." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-"><img width="48%" src="./assets/build-atlas/bash.svg" alt="Bash Scripting: Backups, logs, files. Automation labs." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-"><img width="48%" src="./assets/build-atlas/cissp.svg" alt="CISSP Study: Independent study. 8 security domains." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/extra_work_123hy"><img width="48%" src="./assets/build-atlas/android.svg" alt="Android Labs: Touch, motion, chat. Bounce Lab + ChatWave." /></a>
+  <a href="https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs"><img width="48%" src="./assets/build-atlas/c.svg" alt="C &amp; Data Structures: Search, sort, traverse. 20 C programs." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL"><img width="48%" src="./assets/build-atlas/source.svg" alt="Profile Source: See how this was built. Original SVG art." /></a>
+</p>
+
+<details>
+<summary>Text index and quick links</summary>
 
 **Systems and automation**
 - [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock) · Application health checks and a simulated recovery path.
@@ -34,6 +49,22 @@ In one SQLite restore test, a single order amount changes by 0.50. The restored 
 **Study and profile**
 - [CISSP study notes](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-) · Eight-domain [study tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md) for independent study, not a certification.
 - [Profile source](https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL) · This README, previous [profile artwork](./assets/build-atlas/) and the contribution workflow.
+
+</details>
+
+## Demos and proof
+
+### [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock): a restart isn't a health check
+
+A restart can exit cleanly without bringing the right app back. GhostDock checks the app's HTTP response for the expected identity. In the saved simulation, the replacement passed that check at 22 seconds. Live EC2/SSM testing is still pending.
+
+[Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Read the architecture](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/architecture.md)
+
+### [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation): 40 rows can still be wrong
+
+In one SQLite restore test, a single order amount changes by 0.50. The restored table still has 40 rows. A content hash catches what the row count misses.
+
+[Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
 
 ## GhostDock incident replay
 
@@ -72,11 +103,15 @@ These are simulated times from the [saved journal](https://github.com/ARMAN-KADI
 
 ## Contribution trail
 
-[GitHub activity calendar](https://github.com/ARMAN-KADIWAL#js-contribution-activity-description) · [All public repositories](https://github.com/ARMAN-KADIWAL?tab=repositories)
+<a href="https://github.com/ARMAN-KADIWAL#js-contribution-activity-description"><img width="100%" src="./assets/build-atlas/contribution-cover.svg" alt="Open the GitHub contribution calendar" /></a>
 
 <details>
 <summary>Animated contribution calendar</summary>
 
-<a href="https://github.com/ARMAN-KADIWAL#js-contribution-activity-description"><img width="100%" src="./assets/build-atlas/spectral/contribution-cover.svg" alt="Open the GitHub contribution calendar" /></a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/workbench/calendar-link.png" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/output/snake.svg" width="100%" alt="A snake follows my GitHub contribution calendar. Open the calendar." />
+</picture>
 
 </details>
