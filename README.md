@@ -1,117 +1,68 @@
+<div align="center">
+
 # Arman Kadiwal
+
+### BCA Student · Al Nafi AIOps · Building small systems projects in Python, Bash & Linux
+
+[![GitHub](https://img.shields.io/badge/GitHub-ARMAN--KADIWAL-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARMAN-KADIWAL)
+[![Location](https://img.shields.io/badge/Palanpur%2C%20Gujarat-India-0A66C2?style=for-the-badge)](https://github.com/ARMAN-KADIWAL)
+
+</div>
+
+---
+
+## About me
 
 I write Python and Bash for small systems projects. A lot of my work comes down to two questions: did the app actually come back, and did the backup restore the right data?
 
-[Projects](#repository-gallery) · [Demos and proof](#demos-and-proof) · [Incident replay](#ghostdock-incident-replay)
+I learn by building — numbered labs, deep dives, and small tools — and I keep the results public here so each project can be opened, read, and run.
 
-## Repository gallery
+## Currently learning
 
-Each card opens its repo.
+**Currently learning:** Python, Bash, Linux, and AIOps as a BCA student — and exploring **Azure** and **Terraform** next.
 
-<p align="center">
-  <a href="https://github.com/ARMAN-KADIWAL/GhostDock"><img width="48%" src="./assets/build-atlas/ghostdock.svg" alt="GhostDock: Recovery, verified. 10-event simulation." /></a>
-  <a href="https://github.com/ARMAN-KADIWAL/backup-automation"><img width="48%" src="./assets/build-atlas/backup.svg" alt="Restore integrity: Same rows. Wrong data. 40-row SQLite fixture." /></a>
-</p>
+## Skills
 
-<p align="center">
-  <a href="https://github.com/ARMAN-KADIWAL/python-deep-dive"><img width="48%" src="./assets/build-atlas/python.svg" alt="Python Deep Dive: From basics to capstone. 94 lab folders." /></a>
-  <a href="https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive"><img width="48%" src="./assets/build-atlas/linux.svg" alt="Linux Deep Dive: Practical sysadmin labs. 89 numbered labs." /></a>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Azure (learning)](https://img.shields.io/badge/Azure%20(learning)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Terraform (learning)](https://img.shields.io/badge/Terraform%20(learning)-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
-<p align="center">
-  <a href="https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-"><img width="48%" src="./assets/build-atlas/bash.svg" alt="Bash Scripting: Backups, logs, files. Automation labs." /></a>
-  <a href="https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-"><img width="48%" src="./assets/build-atlas/cissp.svg" alt="CISSP Study: Independent study. 8 security domains." /></a>
-</p>
+## Projects
 
-<p align="center">
-  <a href="https://github.com/ARMAN-KADIWAL/extra_work_123hy"><img width="48%" src="./assets/build-atlas/android.svg" alt="Android Labs: Touch, motion, chat. Bounce Lab + ChatWave." /></a>
-  <a href="https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs"><img width="48%" src="./assets/build-atlas/c.svg" alt="C &amp; Data Structures: Search, sort, traverse. 20 C programs." /></a>
-</p>
+All of my public repositories:
 
-<p align="center">
-  <a href="https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL"><img width="48%" src="./assets/build-atlas/source.svg" alt="Profile Source: See how this was built. Original SVG art." /></a>
-</p>
+| Repository | What it is |
+| --- | --- |
+| [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock) | My first project — application health checks and a simulated incident replay. |
+| [backup-automation](https://github.com/ARMAN-KADIWAL/backup-automation) | Automatically backs up files to Google Drive, with restore verification. |
+| [Linux-Deep-Dive](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive) | Numbered Linux sysadmin labs, worked through step by step. |
+| [python-deep-dive](https://github.com/ARMAN-KADIWAL/python-deep-dive) | My Python deep-dive learning journey with practical labs and projects. |
+| [Python-Automation-Deep-Dive-](https://github.com/ARMAN-KADIWAL/Python-Automation-Deep-Dive-) | Python automation deep dive — labs and small automation projects. |
+| [Bash-Script-Deep-Dive-](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-) | Bash scripting deep dive with hands-on shell labs. |
+| [Bash-Script-Deep-Dive-2](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-2) | Bash Script Deep Dive 2 — the next set of Bash labs. |
+| [TurboC-Data-Structures-Programs](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs) | 20 data structures programs in C for Turbo C++, with explanatory comments. |
+| [Certified-Information-Systems-Security-Professional-CISSP-](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-) | CISSP security study material and notes. |
+| [extra_work_123hy](https://github.com/ARMAN-KADIWAL/extra_work_123hy) | Reverse engineering work and experiments. |
+| [ARMAN-KADIWAL](https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL) | This profile README repository. |
 
-<details>
-<summary>Text index and quick links</summary>
+## Achievements & Highlights
 
-**Systems and automation**
-- [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock) · Application health checks and a simulated recovery path.
-- [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation) · Backup and restore verification.
-- [Linux Deep Dive](https://github.com/ARMAN-KADIWAL/Linux-Deep-Dive#lab-index) · 89 numbered sysadmin labs. Foundation exercises are tracked separately.
-- [Bash Script Deep Dive](https://github.com/ARMAN-KADIWAL/Bash-Script-Deep-Dive-#lab-index) · Shell practice, backups, log rotation and file maintenance.
+- 🏆 **Achievements:** Pull Shark · Quickdraw · YOLO
+- ⭐ **Highlights:** GitHub Developer Program Member · Pro
 
-**Programming and experiments**
-- [Python Deep Dive](https://github.com/ARMAN-KADIWAL/python-deep-dive) · 94 lab folders, including a Task Manager capstone with [11 passing tests](https://github.com/ARMAN-KADIWAL/python-deep-dive/actions/runs/46041721824).
-- [Android experiments](https://github.com/ARMAN-KADIWAL/extra_work_123hy) · Touch and motion in [Bounce Lab](https://github.com/ARMAN-KADIWAL/extra_work_123hy/releases/tag/bounce-lab-v1.0.0), and local conversations in [ChatWave](https://github.com/ARMAN-KADIWAL/extra_work_123hy#android-project-chatwave).
-- [C and data structures](https://github.com/ARMAN-KADIWAL/TurboC-Data-Structures-Programs#programs) · 20 college programs covering searching, sorting, and data structures.
+## Contact
 
-**Study and profile**
-- [CISSP study notes](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-) · Eight-domain [study tracker](https://github.com/ARMAN-KADIWAL/Certified-Information-Systems-Security-Professional-CISSP-/blob/main/docs/PROGRESS.md) for independent study, not a certification.
-- [Profile source](https://github.com/ARMAN-KADIWAL/ARMAN-KADIWAL) · This README, previous [profile artwork](./assets/build-atlas/) and the contribution workflow.
+- 📍 Palanpur, Gujarat, India
+- 💻 GitHub: [@ARMAN-KADIWAL](https://github.com/ARMAN-KADIWAL)
+- 📧 Email: [armanlaptop500@gmail.com](mailto:armanlaptop500@gmail.com)
 
-</details>
+---
 
-## Demos and proof
+<div align="center">
 
-### [GhostDock](https://github.com/ARMAN-KADIWAL/GhostDock): a restart isn't a health check
+*Learning in public — one lab, one project, one commit at a time.*
 
-A restart can exit cleanly without bringing the right app back. GhostDock checks the app's HTTP response for the expected identity. In the saved simulation, the replacement passed that check at 22 seconds. Live EC2/SSM testing is still pending.
-
-[Run the simulation](https://github.com/ARMAN-KADIWAL/GhostDock#try-it-in-one-minute) · [Read the architecture](https://github.com/ARMAN-KADIWAL/GhostDock/blob/main/docs/architecture.md)
-
-### [Backup Automation](https://github.com/ARMAN-KADIWAL/backup-automation): 40 rows can still be wrong
-
-In one SQLite restore test, a single order amount changes by 0.50. The restored table still has 40 rows. A content hash catches what the row count misses.
-
-[Read the test](https://github.com/ARMAN-KADIWAL/backup-automation/blob/bfd56bca604638ce340b5f53af5694843e454fed/tests/test_core.py#L40)
-
-## GhostDock incident replay
-
-```text
-01–03s  Three failed probes
-03s     One local restart attempt
-22s     Replacement passed the application check
-```
-
-These are simulated times from the [saved journal](https://github.com/ARMAN-KADIWAL/GhostDock/blob/62c1c6c57bd19d5c29d6a08061875d0d2092b5a2/docs/examples/simulated-recovery/events.jsonl), not a production recovery benchmark.
-
-<details>
-<summary>Full recording and all 10 journal entries</summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/workbench/replay-mobile-still.png" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/workbench/replay-still.png" />
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/workbench/replay-mobile.gif" />
-  <img src="./assets/workbench/replay.gif" width="100%" alt="GhostDock simulated journal. Three health probes fail, one local restart is attempted, and the replacement application is verified at 22 seconds on the simulated clock. All ten entries are available below." />
-</picture>
-
-| Sequence | Demo clock | Recorded state |
-| ---: | ---: | --- |
-| 0 | 0 s | `CREATED` |
-| 1 | 0 s | `WATCHING` |
-| 2 | 1 s | `SUSPECT` |
-| 3 | 2 s | `SUSPECT` |
-| 4 | 3 s | `SUSPECT` |
-| 5 | 3 s | `REPAIRING_LOCAL` |
-| 6 | 5 s | `CLOUD_PREFLIGHT` |
-| 7 | 5 s | `PROVISIONING` |
-| 8 | 17 s | `VERIFYING_CLOUD` |
-| 9 | 22 s | `RECOVERED_CLOUD` |
-
-</details>
-
-## Contribution trail
-
-<a href="https://github.com/ARMAN-KADIWAL#js-contribution-activity-description"><img width="100%" src="./assets/build-atlas/contribution-cover.svg" alt="Open the GitHub contribution calendar" /></a>
-
-<details>
-<summary>Animated contribution calendar</summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/main/assets/workbench/calendar-link.png" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ARMAN-KADIWAL/ARMAN-KADIWAL/output/snake.svg" width="100%" alt="A snake follows my GitHub contribution calendar. Open the calendar." />
-</picture>
-
-</details>
+</div>
